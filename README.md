@@ -29,6 +29,7 @@ The site deploys to Netlify from CI, and the game gets playtested. The design is
 | pnpm | 9.15.9, pinned in `packageManager` |
 
 pnpm is pinned, so let corepack pick the right version.
+`.tool-versions` pins Node for asdf. If asdf does not have that version yet, run `asdf install`.
 
 ---
 
